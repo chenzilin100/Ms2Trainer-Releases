@@ -28,6 +28,7 @@ Parry-based automatic defense is not currently supported.
 - Windows 10 or Windows 11, 64-bit
 - Mortal Shell II single-player gameplay
 - Supported game builds:
+  - `Steam build 26640691` / `++Sparta-Depot+Release+CL99887+3038-CL-0`
   - `Steam build 26315250` / `++Sparta-Depot+Main+CL98314+1943-CL-0`
   - `Steam build 25478144` / `++Sparta-Depot+Main+CL93241+1511-CL-0`
   - `Steam build 25265616` / `++Sparta-Depot+Main+CL93241+1395-CL-0`

@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.7 - 2026-12-05
+
+- Added support for Mortal Shell II Steam build `26640691`, fixing the incompatible-version message after the game update.
+
 ## v1.2.6 - 2026-11-13
 
 - Updated game compatibility.
