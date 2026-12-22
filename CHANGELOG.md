@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.8 - 2026-12-22
+
+- Added support for Mortal Shell II Steam build `27498299`, fixing the incompatible-version message after the game update.
+
 ## v1.2.7 - 2026-12-05
 
 - Added support for Mortal Shell II Steam build `26640691`, fixing the incompatible-version message after the game update.
